@@ -1,3 +1,7 @@
+**Step 1**
+[Creating ResearchKit Surveys](https://github.com/christinatsan/RSuite-Tutorials/wiki/Creating-Surveys-using-JSON)
+
+**Step 2: Adding Surveys by Platform**
 [Android](https://github.com/christinatsan/RSuite-Tutorials/wiki/Android)
 1. [Intro to Android Studio + ResearchKit](https://github.com/christinatsan/RSuite-Tutorials/wiki/Introduction-to-Android-Studio-&-ResearchKit)
 2. [Getting Started](https://github.com/christinatsan/RSuite-Tutorials/wiki/Getting-Started)
