@@ -16,4 +16,4 @@ iOS
 2. [Getting Started](https://github.com/christinatsan/RSuite-Tutorials/wiki/Getting-Started-(iOS))
 3. [Advanced](https://github.com/christinatsan/RSuite-Tutorials/wiki/Advanced-(iOS))
 4. [Custom ResearchKit Steps](https://github.com/christinatsan/RSuite-Tutorials/wiki/Creating-Custom-ResearchKit-Survey-Steps)
-5. [Deploying app]
+5. [Deploying app](https://github.com/christinatsan/RSuite-Tutorials/wiki/Deploying-app-(iOS))
