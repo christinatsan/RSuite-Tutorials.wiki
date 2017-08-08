@@ -12,7 +12,7 @@ Android
 5. [Deploying app](https://github.com/christinatsan/RSuite-Tutorials/wiki/Deploying-app)
 
 iOS
-1. [Intro to Xcode & ResearchSuite]
+1. [Intro to Xcode & ResearchSuite](https://github.com/christinatsan/RSuite-Tutorials/wiki/Intro-to-Xcode-&-ResearchSuite)
 2. [Getting Started]
 3. [Advanced]
 4. [Custom ResearchKit Steps]
