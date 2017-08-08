@@ -19,7 +19,7 @@ _(ResearchSuite demo app already has a Podfile so skip steps 1 & 2 if building o
      `pod "ResearchSuiteTaskBuilder"`<br>
      `pod "ResearchSuiteResultsProcessor"`<br>
      `pod "ResearchSuiteAppFramework"`<br>
-3. `$ cd` into project directory and `pod install`
+3. `$ cd` into project directory and `$ pod install`
 4. From now on open **AppName.xcworkspace** instead of **AppName.xcodeproj**
 
 **2. Info.plist**
