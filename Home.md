@@ -3,21 +3,21 @@ Welcome to the RSuite-Tutorials wiki!
 ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android) SDK + UX frameworks for developing research study apps.
 
 * Android
-** [Demo barebones RK project]
-** [Demo simple YADL project]
-** [Demo simple PAM project]
-** [Demo simple survey questions project]
-** [Demo simple location-based project]
+1. [Demo barebones RK project]
+2. [Demo simple YADL project]
+3. [Demo simple PAM project]
+4. [Demo simple survey questions project]
+5. [Demo simple location-based project]
 
-** Link to ResearchStack documentation
-** List of available ResearchStack survey steps
+6. [ResearchStack documentation](http://researchstack.org/#documentation)
+7. List of available ResearchStack survey steps
 
 * iOS
-** [Demo barebones RK project]
-** [Demo simple YADL project]
-** [Demo simple PAM project]
-** [Demo simple survey questions project]
-** [Demo simple location-based project]
+1. [Demo barebones RK project]
+2. [Demo simple YADL project]
+3. [Demo simple PAM project]
+4. [Demo simple survey questions project]
+5. [Demo simple location-based project]
 
-** Link to ResearchKit documentation
-** List of available ResearchKit survey steps
+6. [ResearchKit documentation](http://researchkit.org/docs/index.html)
+7. List of available ResearchKit survey steps
