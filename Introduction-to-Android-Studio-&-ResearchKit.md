@@ -1,43 +1,6 @@
-1.Quick Android Studio Overview ([skip if you are already familiar](#Adding-Gradle-dependencies-for-ResearchKit))
+### **Quick Android Studio Overview **
 
-
-
-
-
-dlfjdd
-
-ddd
-
-d
-
-d
-d
-
-d
-
-dd
-d
-
-d
-d
-
-d
-d
-
-d
-d
-
-d
-d
-d
-
-d
-d
-d
-
-d
-d
-d
+1. Download Android Studio from [here](https://developer.android.com/studio/index.html)
 
 
 
@@ -48,5 +11,7 @@ d
 
 
 
-2. Adding Gradle dependencies for ResearchKit
-3. Adding manifest permissions for ResearchKit
+
+
+### **Adding Gradle dependencies for ResearchKit**
+**### Adding manifest permissions for ResearchKit**
