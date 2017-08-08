@@ -1,7 +1,7 @@
 [Android](https://github.com/christinatsan/RSuite-Tutorials/wiki/Android)
 1. [Intro to Android Studio + ResearchKit](https://github.com/christinatsan/RSuite-Tutorials/wiki/Introduction-to-Android-Studio-&-ResearchKit)
 2. [Getting Started](https://github.com/christinatsan/RSuite-Tutorials/wiki/Getting-Started)
-3. [Advanced]
+3. [Advanced](https://github.com/christinatsan/RSuite-Tutorials/wiki/Advanced)
 4. [Custom ResearchKit Steps]
 
 [iOS](https://github.com/christinatsan/RSuite-Tutorials/wiki/iOS)
