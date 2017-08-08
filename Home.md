@@ -1,5 +1,7 @@
 Welcome to the RSuite-Tutorials wiki!
 
+ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android) SDK + UX frameworks for developing research study apps.
+
 * Android
 ** [Demo barebones RK project]
 ** [Demo simple YADL project]
