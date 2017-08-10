@@ -15,7 +15,7 @@ ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android)
 
 **iOS**
 
-1. [Demo barebones RK project]((https://github.com/christinatsan/ResearchSuite-simple-demo)
+1. [Demo barebones RK project](https://github.com/christinatsan/ResearchSuite-simple-demo)
 2. [Demo simple YADL project]
 3. [Demo simple PAM project]
 4. [Demo simple survey questions project]
