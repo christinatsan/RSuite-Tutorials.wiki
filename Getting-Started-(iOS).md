@@ -19,7 +19,7 @@ import ResearchSuiteAppFramework
 ```
 var store: RSStore!
 let delegate = UIApplication.shared.delegate as! AppDelegate
-var sampleDailySurvey: RSAFScheduleItem!
+var sampleSurvey: RSAFScheduleItem!
 ```
 3. In `viewDidLoad()` initialize the ResearchSuite Store:
 `self.store = RSStore()`
