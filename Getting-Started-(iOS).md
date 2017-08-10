@@ -70,9 +70,13 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 
 ### **Handling results**
 
-* Handling survey results for posting to Ohmage
+**Handling survey results for posting to Ohmage**
 
 1. Creating a custom Ohmage datapoint
+
+    * Create a new `swift` file, subclassing `RSRPIntermediateResult` and `RSRPFrontEndTransformer`. _For example, in this case name it `DailySurveyResult.swift`._.
+    * 
+
 2. Result processing and posting to Ohmage server
 
 * Handling survey results for use in application
