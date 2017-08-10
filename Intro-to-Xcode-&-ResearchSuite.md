@@ -13,16 +13,17 @@ To install cocoapods:   `$ sudo gem install cocoapods`
 Using cocoapods in a ResearchSuite project:<br>
 _(ResearchSuite demo app already has a Podfile so skip steps 1 & 2 if building off the demo.)_
 1. `$ cd` into project directory and create a Podfile with `$ pod init`
-2. Open the Podfile with your text editor and add the dependencies needed.The required ResearchSuite dependencies are: <br> 
-     `pod "OhmageOMHSDK"`<br>
-     `pod "OhmageOMHSDK/RKSupport"`<br>
-     `pod "OhmageOMHSDK/RSRPSupport"`<br>
-     `pod "OhmageOMHSDK/RSTBSupport"`<br>
-     `pod "sdlrkx"`<br>
-     `pod "ResearchKit", '~> 1.3'`<br>
-     `pod "ResearchSuiteTaskBuilder"`<br>
-     `pod "ResearchSuiteResultsProcessor"`<br>
-     `pod "ResearchSuiteAppFramework"`<br>
+2. Open the Podfile with your text editor and add the dependencies needed.The required ResearchSuite dependencies are: <br>
+```  pod "OhmageOMHSDK"<br>
+     pod "OhmageOMHSDK/RKSupport"<br>
+     pod "OhmageOMHSDK/RSRPSupport"<br>
+     pod "OhmageOMHSDK/RSTBSupport"<br>
+     pod "sdlrkx"<br>
+     pod "ResearchKit", '~> 1.3'<br>
+     pod "ResearchSuiteTaskBuilder"<br>
+     pod "ResearchSuiteResultsProcessor"<br>
+     pod "ResearchSuiteAppFramework"<br>
+```
 3. `$ cd` into project directory and `$ pod install`
 4. From now on open **AppName.xcworkspace** instead of **AppName.xcodeproj**
 
