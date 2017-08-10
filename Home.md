@@ -13,6 +13,7 @@ ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android)
 4. [Demo simple survey questions project]
 5. [Demo simple location-based project](https://github.com/ResearchSuite/RSuiteGeofence-Android)
 6. [ResearchStack documentation](http://researchstack.org/#documentation)
+
 <br>
 
 **List of available ResearchStack survey steps**
@@ -31,5 +32,6 @@ ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android)
 6. [ResearchKit documentation](http://researchkit.org/docs/index.html)
 
 <br>
+
 **List of available ResearchKit survey steps**
 
