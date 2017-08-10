@@ -52,14 +52,7 @@ func launchActivity(forItem item: RSAFScheduleItem) {
                 
             }
             
-            self?.dismiss(animated: true,completion: {
-            /* 1.If you want to launch another survey you can do so from here:
-                  self.nextSurvey = AppDelegate.loadScheduleItem(filename: "nextSurvey")
-                  self.launchActivity(forItem: (self.nextSurvey)!)
-               2. Leave blank here to dismiss survey and stay in home page
-               3. Otherwise navigate to next view controller from here */
-
-                
+            self?.dismiss(animated: true,completion: {     
             })
             
         }
@@ -77,8 +70,12 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 
 ### **Handling results**
 
+* Handling survey results for posting to Ohmage
+
 1. Creating a custom Ohmage datapoint
 2. Result processing and posting to Ohmage server
-3. 
+
+* Handling survey results for use in application
+ 
 
 ### **Handling navigation**
