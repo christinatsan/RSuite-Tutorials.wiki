@@ -26,11 +26,212 @@ _(ResearchSuite demo app already has a Podfile so skip steps 1 & 2 if building o
 ```
 3. `$ cd` into project directory and `$ pod install`
 4. From now on open **AppName.xcworkspace** instead of **AppName.xcodeproj**
+<br>
 
 **2. Info.plist**
 
+The [ResearchSuite simple demo](https://github.com/christinatsan/ResearchSuite-simple-demo) takes care of the following, but if you are starting a new project:
+
+Add the following keys as type `String` in the `Info.plist` file. In the value field for each key add a short description why each permission is needed. (_Note: ResearchSuite dependencies require all these permissions_)
+
+1. `Privacy - Motion Usage Description`
+2. `Privacy - Microphone Usage Description`
+3. `Privacy - Health Update Usage Description`
+4. `Privacy - Camera Usage Description`
+<br>
 
 **3. App Delegate**
+
+The [ResearchSuite simple demo](https://github.com/christinatsan/ResearchSuite-simple-demo) takes care of the following, but if you are starting a new project follow these instructions to set up your own ResearchSuite project:
+
+**In the `AppDelegate.swift` file:**
+ 
+1. Import:
+```
+import OhmageOMHSDK
+import ResearchSuiteTaskBuilder
+import ResearchSuiteResultsProcessor
+import ResearchSuiteAppFramework
+import Gloss
+import sdlrkx
+```
+2. Add the following variable declarations under the class implementation:
+```
+var store: RSStore!
+var ohmageManager: OhmageOMHManager!
+var taskBuilder: RSTBTaskBuilder!
+var resultsProcessor: RSRPResultsProcessor!
+```
+3. Implement the initialize Ohmage function:
+```
+func initializeOhmage(credentialsStore: OhmageOMHSDKCredentialStore) -> OhmageOMHManager {
+        
+        //Initializa OMH client by loading credentials from OMHClient.plist
+        guard let file = Bundle.main.path(forResource: "OMHClient", ofType: "plist") else {
+            fatalError("Could not initialze OhmageManager")
+        }
+        
+        
+        let omhClientDetails = NSDictionary(contentsOfFile: file)
+        
+        guard let baseURL = omhClientDetails?["OMHBaseURL"] as? String,
+            let clientID = omhClientDetails?["OMHClientID"] as? String,
+            let clientSecret = omhClientDetails?["OMHClientSecret"] as? String else {
+                fatalError("Could not initialze OhmageManager")
+        }
+        
+        if let ohmageManager = OhmageOMHManager(baseURL: baseURL,
+                                                clientID: clientID,
+                                                clientSecret: clientSecret,
+                                                queueStorageDirectory: "ohmageSDK",
+                                                store: credentialsStore) {
+            return ohmageManager
+        }
+        else {
+            fatalError("Could not initialize OhmageManager")
+        }
+        
+    }
+```
+4. Add the following to the existing application launch function:
+```
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+        // Override point for customization after application launch.
+        
+        self.store = RSStore()
+        self.ohmageManager = self.initializeOhmage(credentialsStore: self.store)
+        
+        self.taskBuilder = RSTBTaskBuilder(
+            stateHelper: self.store,
+            elementGeneratorServices: AppDelegate.elementGeneratorServices,
+            stepGeneratorServices: AppDelegate.stepGeneratorServices,
+            answerFormatGeneratorServices: AppDelegate.answerFormatGeneratorServices
+        )
+        
+        self.resultsProcessor = RSRPResultsProcessor(
+            frontEndTransformers: AppDelegate.resultsTransformers,
+            backEnd: ORBEManager(ohmageManager: self.ohmageManager)
+        )
+      
+        return true
+    }
+```
+5. Implement a sign out function:
+```
+    open func signOut() {
+        
+        self.ohmageManager.signOut { (error) in
+            
+            self.store.reset()
+            
+            DispatchQueue.main.async {
+                self.showViewController(animated: true)
+            }
+            
+        }
+    }
+```
+6. Initialize step generators:
+```
+    // Make sure to include all step generators needed for your survey steps here
+    open class var stepGeneratorServices: [RSTBStepGenerator] {
+        return [
+            RSTBLocationStepGenerator(),
+            CTFOhmageLoginStepGenerator(),
+            RSTBInstructionStepGenerator(),
+            RSTBTextFieldStepGenerator(),
+            RSTBIntegerStepGenerator(),
+            RSTBDecimalStepGenerator(),
+            RSTBTimePickerStepGenerator(),
+            RSTBFormStepGenerator(),
+            RSTBDatePickerStepGenerator(),
+            RSTBSingleChoiceStepGenerator(),
+            RSTBMultipleChoiceStepGenerator(),
+            RSTBBooleanStepGenerator(),
+            RSTBPasscodeStepGenerator(),
+            RSTBScaleStepGenerator()
+        ]
+    }
+    
+    // Make sure to include all step generators needed for your survey steps here also
+    open class var answerFormatGeneratorServices:  [RSTBAnswerFormatGenerator] {
+        return [
+            RSTBLocationStepGenerator(),
+            RSTBTextFieldStepGenerator(),
+            RSTBSingleChoiceStepGenerator(),
+            RSTBIntegerStepGenerator(),
+            RSTBDecimalStepGenerator(),
+            RSTBTimePickerStepGenerator(),
+            RSTBDatePickerStepGenerator(),
+            RSTBScaleStepGenerator()
+        ]
+    }
+    
+    open class var elementGeneratorServices: [RSTBElementGenerator] {
+        return [
+            RSTBElementListGenerator(),
+            RSTBElementFileGenerator(),
+            RSTBElementSelectorGenerator()
+        ]
+    }
+```
+7. Initialize result transformer:
+```
+   // Make sure to include any result transforms for custom steps here
+    open class var resultsTransformers: [RSRPFrontEndTransformer.Type] {
+        return [
+            YADLFullRaw.self,
+            YADLSpotRaw.self,
+            CTFBARTSummaryResultsTransformer.self,
+            CTFDelayDiscountingRawResultsTransformer.self
+        ]
+    }
+```
+8. Add the following functions for managing the activities to be loaded:
+```
+    
+    //utilities
+    static func loadSchedule(filename: String) -> RSAFSchedule? {
+        guard let json = AppDelegate.getJson(forFilename: filename) as? JSON else {
+            return nil
+        }
+        
+        return RSAFSchedule(json: json)
+    }
+    
+    static func loadScheduleItem(filename: String) -> RSAFScheduleItem? {
+        guard let json = AppDelegate.getJson(forFilename: filename) as? JSON else {
+            return nil
+        }
+        
+        return RSAFScheduleItem(json: json)
+    }
+    
+    static func loadActivity(filename: String) -> JSON? {
+        return AppDelegate.getJson(forFilename: filename) as? JSON
+    }
+    
+    static func getJson(forFilename filename: String, inBundle bundle: Bundle = Bundle.main) -> JsonElement? {
+        
+        guard let filePath = bundle.path(forResource: filename, ofType: "json")
+            else {
+                assertionFailure("unable to locate file \(filename)")
+                return nil
+        }
+        
+        guard let fileContent = try? Data(contentsOf: URL(fileURLWithPath: filePath))
+            else {
+                assertionFailure("Unable to create NSData with content of file \(filePath)")
+                return nil
+        }
+        
+        let json = try! JSONSerialization.jsonObject(with: fileContent, options: JSONSerialization.ReadingOptions.mutableContainers)
+        
+        return json as JsonElement?
+    }
+```
+
+
 ### **Adding team signing**
 ***
 
