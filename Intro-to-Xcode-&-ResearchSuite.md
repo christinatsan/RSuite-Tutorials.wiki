@@ -232,6 +232,4 @@ func initializeOhmage(credentialsStore: OhmageOMHSDKCredentialStore) -> OhmageOM
 ```
 
 
-### **Adding team signing**
-***
 
