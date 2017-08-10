@@ -76,4 +76,9 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 
 
 ### **Handling results**
+
+1. Creating a custom Ohmage datapoint
+2. Result processing and posting to Ohmage server
+3. 
+
 ### **Handling navigation**
