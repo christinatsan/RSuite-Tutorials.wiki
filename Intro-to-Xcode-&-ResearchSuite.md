@@ -2,12 +2,14 @@
 ***
 Please go over [this](https://learn.co/lessons/reading-ios-xcode-overview) basic overview of the Xcode workspace environment first.
  
-1. Open Xcode & select `Create a new Xcode project`
-![image](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%2012.29.56%20PM.png?raw=true)
+1. Open Xcode & select **Create a new Xcode project**
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%2012.29.56%20PM.png?raw=true)
 
-2. Then select `Single View Application`, name your project, and select `create`
-3.
+2. Then select **Single View Application** and click _next_
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%2012.30.09%20PM.png?raw=true)
 
+3. Fill in the options for your project
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%2012.37.00%20PM.png?raw=true)
 
 ### **Handling dependencies & permissions**
 ***
