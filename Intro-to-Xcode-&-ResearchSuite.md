@@ -11,6 +11,40 @@ Please go over [this](https://learn.co/lessons/reading-ios-xcode-overview) basic
 3. Fill in the options for your project
 ![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%2012.37.00%20PM.png?raw=true)
 
+Click on the run button in the toolbar to run your app in the simulator and confirm that everything works! (_you should be seeing a white screen since we haven't designed the interface yet_)
+
+To get started with building the interface:
+
+1. Select **Main.storyboard** from the navigator on the left.
+
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.01.26%20PM.png?raw=true)
+
+2. Select a **Button** object from the Object Library in the utilities pane on the right.
+
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.03.01%20PM.png?raw=true)
+
+3. Drag the `button` to the View Controller in the storyboard.
+
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.06.36%20PM.png?raw=true)
+
+4. You can edit the `button` properties (name, color, etc) from the attributes inspector in the utilities pane on the right.
+
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.06.58%20PM.png?raw=true)
+
+5. Click on `Show the Assistant editor` button in the toolbar in the top right corner. The bottom pane in the center should now show the **ViewController.swift** file.
+
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.09.02%20PM.png?raw=true)
+
+6. Select the `button` object in the storyboard while simultaneously holding down `control` on your keyboard. Drag the blue arrow formed to the **ViewController.swift** file, right under the `class ViewController: UIViewController {`, to create an outlet. Name your button outlet and select `connect`.
+
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.26.45%20PM.png?raw=true)
+
+7. Select the `button` object in the storyboard **again** while simultaneously holding down `control` on your keyboard. Drag the blue arrow formed to the *ViewController.swift** file, right under the `viewDidLoad` function's closing brace. This time choose the `Action` option instead of `Outlet`, name your button action, and select `connect`.
+
+![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.16.53%20PM.png?raw=true)
+
+That's it! Run again on the simulator to see your new interface.
+
 ### **Handling dependencies & permissions**
 ***
 
