@@ -78,7 +78,7 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 1. Creating a custom Ohmage datapoint
 
     * Create a new `swift` file, subclassing `RSRPIntermediateResult` and `RSRPFrontEndTransformer`. _For example, in this case name it `DailySurveyResult.swift`._. You can find a full implementation of this in the ResearchSuite simple demo [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/DailySurveyResult.swift).
-    * In **line 18** of `DailySurveyResult.swift` you specify the name of the supported result transform, which should match the the value of the key `transform` in the corresponding survey json file. (In our case it corresponds to **line 29** in the `SampleDailySurvey.json` file, which can also be found [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/sampleDailySurvey.json).
+    * In **line 18** of `DailySurveyResult.swift` you specify the name of the supported result transform, which should match the the value of the key `transform` in the corresponding survey json file. (In our case it corresponds to **line 29** in the [SampleDailySurvey.json](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/sampleDailySurvey.json) file.
     * In the `transform` function of `DailySurveyResult.swift` (in our case in **line 26**), define each intermediate step result and then return an `RSRPIntermediateResult` consisting of the **uuid**, **taskIdentifier**, **taskRunUUID**, and each of the previously initialized intermediate step results.
        * In our case, we define the intermediate step result `question_1` which corresponds to the multiple choice survey step with identifier **question_1** (in `SampleDailySurvey.json`, lines 11-23).  
        * We then define and return the intermediate result `daily`, consisting of the **uuid**, **taskIdentifier**, **taskRunUUID**, and each of the previously initialized intermediate step results (in this case the step result **question_1**)
@@ -91,10 +91,12 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 
     * The `resultsProcessor` defined for you in the App Delegate takes care of posting the transformed results to the Ohmage server. 
 
-    * Make sure to always call `appDelegate.resultsProcessor.processResult(taskResult: taskResult, resultTransforms: item.resultTransforms)` when you receive a task result from the completed survey (as seen in **line 63** `MainViewController.swift` [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/MainViewController.swift), and in **line 39** `OnboardingViewController.swift` [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/OnboardingViewController.swift)).
+    * Make sure to always call `appDelegate.resultsProcessor.processResult(taskResult: taskResult, resultTransforms: item.resultTransforms)` when you receive a task result from the completed survey (as seen in **line 63** [MainViewController.swif](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/MainViewController.swift), and in **line 39** [OnboardingViewController.swift](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/OnboardingViewController.swift)).
 
 **Handling survey results for use in application**
  
+
+<br>
 
 ### **Handling navigation**
 ***
