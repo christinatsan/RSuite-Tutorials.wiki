@@ -91,7 +91,7 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 
     * The `resultsProcessor` defined for you in the App Delegate takes care of posting the transformed results to the Ohmage server. 
 
-    * Make sure to always call `appDelegate.resultsProcessor.processResult(taskResult: taskResult, resultTransforms: item.resultTransforms)` when you receive a task result from the completed survey (as seen in **line 63** [MainViewController.swif](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/MainViewController.swift), and in **line 39** [OnboardingViewController.swift](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/OnboardingViewController.swift)).
+    * Make sure to always call `appDelegate.resultsProcessor.processResult(taskResult: taskResult, resultTransforms: item.resultTransforms)` when you receive a task result from the completed survey (as seen in **line 63** [MainViewController.swift](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/MainViewController.swift), and in **line 39** [OnboardingViewController.swift](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/OnboardingViewController.swift)).
 
 **Handling survey results for use in application**
  
