@@ -29,7 +29,7 @@ To get started with building the interface:
 
 4. You can edit the `button` properties (name, color, etc) from the attributes inspector in the utilities pane on the right.
 
-![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.06.58%20PM.png?raw=true)
+     ![](https://github.com/christinatsan/RSuite-Tutorials/blob/master/assets/Screen%20Shot%202017-08-11%20at%201.06.58%20PM.png?raw=true)
 
 5. Click on `Show the Assistant editor` button in the toolbar in the top right corner. The bottom pane in the center should now show the **ViewController.swift** file.
 
