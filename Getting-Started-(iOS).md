@@ -1,10 +1,12 @@
 ### **Adding JSON survey**
+***
 
 1. Right click on project name -> Create a **New Group** named `config`
 2. Right click on `config` -> Create a **New Group** named `json`
 3. Drag and drop your .json survey files under `json`
 
 ### **Displaying a survey**
+***
 
 Surveys can be set to displayed from a ViewController. Navigate to the ViewController you wish to display the survey from. The following are also demonstrated in the [ResearchSuite simple demo](https://github.com/christinatsan/ResearchSuite-simple-demo)
 
@@ -69,17 +71,30 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 
 
 ### **Handling results**
+***
 
 **Handling survey results for posting to Ohmage**
 
 1. Creating a custom Ohmage datapoint
 
-    * Create a new `swift` file, subclassing `RSRPIntermediateResult` and `RSRPFrontEndTransformer`. _For example, in this case name it `DailySurveyResult.swift`._.
-    * 
+    * Create a new `swift` file, subclassing `RSRPIntermediateResult` and `RSRPFrontEndTransformer`. _For example, in this case name it `DailySurveyResult.swift`._. You can find a full implementation of this in the ResearchSuite simple demo [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/DailySurveyResult.swift).
+    * In **line 18** of `DailySurveyResult.swift` you specify the name of the supported result transform, which should match the the value of the key `transform` in the corresponding survey json file. (In our case it corresponds to **line 29** in the `SampleDailySurvey.json` file, which can also be found [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/sampleDailySurvey.json).
+    * In the `transform` function of `DailySurveyResult.swift` (in our case in **line 26**), define each intermediate step result and then return an `RSRPIntermediateResult` consisting of the **uuid**, **taskIdentifier**, **taskRunUUID**, and each of the previously initialized intermediate step results.
+       * In our case, we define the intermediate step result `question_1` which corresponds to the multiple choice survey step with identifier **question_1** (in `SampleDailySurvey.json`, lines 11-23).  
+       * We then define and return the intermediate result `daily`, consisting of the **uuid**, **taskIdentifier**, **taskRunUUID**, and each of the previously initialized intermediate step results (in this case the step result **question_1**)
+
+    * Create a new swift file extending `DailySurveyResult`, subclassing `OMHDataPointBuilder`. For example, in this case name it `DailySurveyResult+OMHDataPoint.swift`. You can get a full implementation of this in the ResearchSuite simple demo [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/DailySurveyResult%2BOMHDatapoint.swift)
+    * In the `body` var of `DailySurveyResult+OMHDataPoint.swift` (in our case in **line 40**, set the dictionary values to be posted to Ohmage.
+ 
 
 2. Result processing and posting to Ohmage server
 
-* Handling survey results for use in application
+    * The `resultsProcessor` defined for you in the App Delegate takes care of posting the transformed results to the Ohmage server. 
+
+    * Make sure to always call `appDelegate.resultsProcessor.processResult(taskResult: taskResult, resultTransforms: item.resultTransforms)` when you receive a task result from the completed survey (as seen in **line 63** `MainViewController.swift` [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/MainViewController.swift), and in **line 39** `OnboardingViewController.swift` [here](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/OnboardingViewController.swift)).
+
+**Handling survey results for use in application**
  
 
 ### **Handling navigation**
+***
