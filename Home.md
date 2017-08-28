@@ -12,7 +12,7 @@ ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android)
    * [Demo simple YADL project]
    * [Demo simple PAM project]
    * [Demo simple survey questions project]
-   * [Demo simple location-based project](https://github.com/ResearchSuite/RSuiteGeofence-Android)
+   * [Demo simple location-tracking project](https://github.com/ResearchSuite/RSuiteGeofence-Android)
 
 * **List of available ResearchStack survey steps**
 
@@ -28,7 +28,7 @@ ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android)
    * [Demo simple YADL project](https://github.com/ResearchSuite/RSuiteYADL-ios)
    * [Demo simple PAM project]
    * [Demo simple survey questions project]
-   * [Demo simple location-based project](https://github.com/ResearchSuite/RSuite-Geofence-ios)
+   * [Demo simple location-tracking project](https://github.com/ResearchSuite/RSuite-Geofence-ios)
 
 * **List of available ResearchKit survey steps**
 
