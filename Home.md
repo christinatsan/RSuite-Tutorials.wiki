@@ -4,34 +4,31 @@ ResearchSuite is an extension of the ResearchKit(iOS) and ResearchStack(Android)
 
 ### **Android**
 ***
+* **ResearchStack documentation:** [http://researchstack.org/#documentation](http://researchstack.org/#documentation)
 
-**Available demo projects using ResearchSuite:**
+* **Available demo projects using ResearchSuite:**
 
-1. [Demo simple RK project]
-2. [Demo simple YADL project]
-3. [Demo simple PAM project]
-4. [Demo simple survey questions project]
-5. [Demo simple location-based project](https://github.com/ResearchSuite/RSuiteGeofence-Android)
-6. [ResearchStack documentation](http://researchstack.org/#documentation)
+   * [Demo simple RK project]
+   * [Demo simple YADL project]
+   * [Demo simple PAM project]
+   * [Demo simple survey questions project]
+   * [Demo simple location-based project](https://github.com/ResearchSuite/RSuiteGeofence-Android)
 
-<br>
-
-**List of available ResearchStack survey steps**
+* **List of available ResearchStack survey steps**
 
 
 ### **iOS**
 ***
 
-**Available demo projects using ResearchSuite:**
+* **ResearchKit documentation:** [http://researchkit.org/docs/index.html](http://researchkit.org/docs/index.html)
 
-1. [Demo simple RK project](https://github.com/christinatsan/ResearchSuite-simple-demo)
-2. [Demo simple YADL project](https://github.com/ResearchSuite/RSuiteYADL-ios)
-3. [Demo simple PAM project]
-4. [Demo simple survey questions project]
-5. [Demo simple location-based project](https://github.com/ResearchSuite/RSuite-Geofence-ios)
-6. [ResearchKit documentation](http://researchkit.org/docs/index.html)
+* **Available demo projects using ResearchSuite:**
 
-<br>
+   * [Demo simple RK project](https://github.com/christinatsan/ResearchSuite-simple-demo)
+   * [Demo simple YADL project](https://github.com/ResearchSuite/RSuiteYADL-ios)
+   * [Demo simple PAM project]
+   * [Demo simple survey questions project]
+   * [Demo simple location-based project](https://github.com/ResearchSuite/RSuite-Geofence-ios)
 
-**List of available ResearchKit survey steps**
+* **List of available ResearchKit survey steps**
 
