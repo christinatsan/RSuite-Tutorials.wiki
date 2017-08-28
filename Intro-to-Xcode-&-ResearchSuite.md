@@ -1,4 +1,4 @@
-### **Quick Xcode overview ([skip if you are familiar with Xcode & iOS development](https://github.com/christinatsan/RSuite-Tutorials/wiki/Intro-to-Xcode-%26-ResearchSuite/_edit#handling-dependencies--permissions))**
+### **Quick Xcode overview ([skip if you are familiar with Xcode & iOS development](https://github.com/christinatsan/RSuite-Tutorials/wiki/Intro-to-Xcode-%26-ResearchSuite/#handling-dependencies--permissions))**
 ***
 Please go over [this](https://learn.co/lessons/reading-ios-xcode-overview) basic overview of the Xcode workspace environment first.
  
