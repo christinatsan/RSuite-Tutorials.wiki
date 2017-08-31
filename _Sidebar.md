@@ -8,10 +8,10 @@
 
 Android
 1. [Intro to Android Studio + ResearchSuite](https://github.com/christinatsan/RSuite-Tutorials/wiki/Introduction-to-Android-Studio-&-ResearchKit)
-2. [Getting Started](https://github.com/christinatsan/RSuite-Tutorials/wiki/Getting-Started)
-3. [Advanced](https://github.com/christinatsan/RSuite-Tutorials/wiki/Advanced)
-4. [Custom ResearchStack Steps](https://github.com/christinatsan/RSuite-Tutorials/wiki/Creating-Custom-ResearchKit-Survey-Steps)
-5. [Deploying app](https://github.com/christinatsan/RSuite-Tutorials/wiki/Deploying-app)
+2. [Getting Started](https://github.com/christinatsan/RSuite-Tutorials/wiki/Getting-Started-(Android))
+3. [Advanced](https://github.com/christinatsan/RSuite-Tutorials/wiki/Advanced-(Android))
+4. [Custom ResearchStack Steps](https://github.com/christinatsan/RSuite-Tutorials/wiki/Creating-Custom-ResearchKit-Survey-Steps-(Android))
+5. [Deploying app](https://github.com/christinatsan/RSuite-Tutorials/wiki/Deploying-app-(Android))
 
 iOS
 1. [Intro to Xcode & ResearchSuite](https://github.com/christinatsan/RSuite-Tutorials/wiki/Intro-to-Xcode-&-ResearchSuite)
