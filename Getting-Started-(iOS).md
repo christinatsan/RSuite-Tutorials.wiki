@@ -99,6 +99,7 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 <br>
 
 ### **Handling completion of a task**
+***
 
 When a task is finished and the RSATaskViewController dismissed (as in line 68 [OnboardingViewController.swift](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/OnboardingViewController.swift)), you do either of the following:
 
