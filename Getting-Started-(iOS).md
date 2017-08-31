@@ -98,5 +98,29 @@ func launchActivity(forItem item: RSAFScheduleItem) {
 
 <br>
 
-### **Handling navigation**
+### **Handling completion of a task**
+
+When a task is finished and the RSATaskViewController dismissed (as in line 68 [OnboardingViewController.swift](https://github.com/christinatsan/ResearchSuite-simple-demo/blob/master/ResearchSuite-simple-demo/OnboardingViewController.swift)), you do either of the following:
+
+1. Launch another task (consisting of a survey). You can launch the next survey using:
+```
+   self.nextSurvey = AppDelegate.loadScheduleItem(filename: "nextSurveyName")
+   self.launchActivity(forItem: (self.nextSurveyName)!)
+```
+where **nextSurveyName** in the above code snippet is the filename of the json file corresponding to the desired survey.
+
+2. Leave blank in order to dismiss the survey task and return to the ViewController that launched this task
+
+3. Navigate to another View Controller. To do so:
+
+   * First create a new storyboard file. 
+   * Navigate to the new storyboard and add a View Controller from the Object Library
+   * Make sure **Is Initial View Controller** is checked under the Attributes Inspector
+
+```
+ let storyboard = UIStoryboard(name: "nextStoryboardViewController", bundle: Bundle.main)
+ let vc = storyboard.instantiateInitialViewController()
+ appDelegate.transition(toRootViewController: vc!, animated: true)
+```
+where **nextStoryboardViewController** in the above code snippet is the name of the storyboard file you created.
 ***
