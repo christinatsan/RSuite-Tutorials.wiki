@@ -52,6 +52,11 @@ That's it! Run again on the simulator to see your new interface.
 
 Cocoapods is a dependency manager for Xcode. The dependencies for a project are specified in a textfile called a Podfile.
 
+Before you install the following dependencies, do the following:
+
+1. Download the ResearchSuiteResultsProcessor
+2. Download the Research
+
 To install cocoapods:   `$ sudo gem install cocoapods`
 
 Using cocoapods in a ResearchSuite project:<br>
