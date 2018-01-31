@@ -76,7 +76,7 @@ _(If you are running the ResearchSuite demo app skip steps 1 & 2, since it inclu
      pod "ResearchSuiteTaskBuilder"
      pod "ResearchSuiteAppFramework"
 ```
-Here is an example of what my Podfile looks like:
+Here is an example of what my Podfile looks like. (https://github.com/ResearchSuite/YADL-Reference-App/blob/master/Podfile)
 
 
 
