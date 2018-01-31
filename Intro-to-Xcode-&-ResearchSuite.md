@@ -54,18 +54,18 @@ Cocoapods is a dependency manager for Xcode. The dependencies for a project are 
 
 Before you install the following dependencies, do the following:
 
-1. Download the ResearchSuiteResultsProcessor
-2. Download the Research
+1. Download the ResearchSuiteResultsProcessor(https://github.com/ResearchSuite/ResearchSuiteResultsProcessor-ios)
+2. Download the sdlrkx(https://github.com/ResearchSuite/sdl-rkx)
 
 To install cocoapods:   `$ sudo gem install cocoapods`
 
 Using cocoapods in a ResearchSuite project:<br>
-_(ResearchSuite demo app already has a Podfile so skip steps 1 & 2 if building off the demo.)_
+_(If you are running the ResearchSuite demo app skip steps 1 & 2, since it includes a Podfile. If you are running one of the AVA demo apps (BackPain, MEDL, PAM, a Podfile is also included but please edit the local paths to the ResearchSuiteResultsProcessor, ResearchSuiteResultsProcessor/CSVBackend, and sdlrkx dependencies to the directories they were downloaded in your system. See below for example. )_
 1. `$ cd` into project directory and create a Podfile with `$ pod init`
 2. Open the Podfile with your text editor and add the dependencies needed.The required ResearchSuite dependencies are: <br>
 ```  
      pod "ResearchSuiteResultsProcessor", :path => 'path to ResearchSuiteResultsProcessor-ios'
-     pod  pod "ResearchSuiteResultsProcessor/CSVBackend", :path => 'path to ResearchSuiteResultsProcessor-ios'
+     pod "ResearchSuiteResultsProcessor/CSVBackend", :path => 'path to ResearchSuiteResultsProcessor-ios'
      pod "SwiftyMarkdown", :git => 'https://github.com/avalla/SwiftyMarkdown', :branch => 'swift3'
      pod "OhmageOMHSDK"
      pod "OhmageOMHSDK/RKSupport"
@@ -76,6 +76,10 @@ _(ResearchSuite demo app already has a Podfile so skip steps 1 & 2 if building o
      pod "ResearchSuiteTaskBuilder"
      pod "ResearchSuiteAppFramework"
 ```
+Here is an example of what my Podfile looks like:
+
+
+
 3. `$ cd` into project directory and `$ pod install`
 4. From now on open **AppName.xcworkspace** instead of **AppName.xcodeproj**
 <br>
