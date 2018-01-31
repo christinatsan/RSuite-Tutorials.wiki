@@ -59,14 +59,16 @@ _(ResearchSuite demo app already has a Podfile so skip steps 1 & 2 if building o
 1. `$ cd` into project directory and create a Podfile with `$ pod init`
 2. Open the Podfile with your text editor and add the dependencies needed.The required ResearchSuite dependencies are: <br>
 ```  
+     pod "ResearchSuiteResultsProcessor", :path => 'path to ResearchSuiteResultsProcessor-ios'
+     pod  pod "ResearchSuiteResultsProcessor/CSVBackend", :path => 'path to ResearchSuiteResultsProcessor-ios'
+     pod "SwiftyMarkdown", :git => 'https://github.com/avalla/SwiftyMarkdown', :branch => 'swift3'
      pod "OhmageOMHSDK"
      pod "OhmageOMHSDK/RKSupport"
      pod "OhmageOMHSDK/RSRPSupport"
      pod "OhmageOMHSDK/RSTBSupport"
-     pod "sdlrkx"
-     pod "ResearchKit", '~> 1.3'
+     pod "sdlrkx", :path => 'path to sdl-rkx'
+     pod "ResearchKit"
      pod "ResearchSuiteTaskBuilder"
-     pod "ResearchSuiteResultsProcessor"
      pod "ResearchSuiteAppFramework"
 ```
 3. `$ cd` into project directory and `$ pod install`
