@@ -60,7 +60,7 @@ Before you install the following dependencies, do the following:
 To install cocoapods:   `$ sudo gem install cocoapods`
 
 Using cocoapods in a ResearchSuite project:<br>
-_(If you are running the ResearchSuite demo app skip steps 1 & 2, since it includes a Podfile. If you are running one of the AVA demo apps (BackPain, MEDL, PAM, a Podfile is also included but please edit the local paths to the ResearchSuiteResultsProcessor, ResearchSuiteResultsProcessor/CSVBackend, and sdlrkx dependencies to the directories they were downloaded in your system. See below for example. )_
+_(If you are running the ResearchSuite demo app skip steps 1 & 2, since it includes a Podfile. If you are running one of the AVA demo apps (BackPain, MEDL, PAM) a Podfile is also included but please edit the local paths to the ResearchSuiteResultsProcessor, ResearchSuiteResultsProcessor/CSVBackend, and sdlrkx dependencies to the directories they were downloaded in your system. See below for example. )_
 1. `$ cd` into project directory and create a Podfile with `$ pod init`
 2. Open the Podfile with your text editor and add the dependencies needed.The required ResearchSuite dependencies are: <br>
 ```  
