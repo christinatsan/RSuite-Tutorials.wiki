@@ -20,6 +20,8 @@ In general terms, the structure of a ResearchSuite app is defined by a JSON file
    * [Demo simple survey questions project]
    * [Demo simple location-tracking project](https://github.com/ResearchSuite/RSuite-Geofence-ios)
 
+* **List of available ResearchKit survey steps**
+
 ### **Android**
 ***
 * **ResearchStack documentation:** [http://researchstack.org/#documentation](http://researchstack.org/#documentation)
@@ -38,5 +40,5 @@ In general terms, the structure of a ResearchSuite app is defined by a JSON file
 
 
 
-* **List of available ResearchKit survey steps**
+
 
